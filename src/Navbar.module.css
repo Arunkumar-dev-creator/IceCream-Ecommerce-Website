@@ -1,0 +1,33 @@
+.card{
+background-color: antiquewhite;
+width: 100%;
+height: 70px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+
+
+
+}
+.card img{
+  border-radius: 100px;
+  width: 60px;
+  height: 60px;
+  margin-left: 20px;
+}
+.card ul{
+  display: flex;
+
+
+}
+li{
+  list-style: none;
+   margin-right: 20px;
+}
+.card button{
+  background-color: rgb(128, 187, 238);
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  margin-right: 20px;
+}

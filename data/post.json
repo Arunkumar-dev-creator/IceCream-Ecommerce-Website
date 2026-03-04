@@ -1,0 +1,103 @@
+{
+
+
+"post" : [
+    {
+      "id" : 1,
+      "name": "Venilla",
+      "price": 200,
+      "image": "https://www.savoryexperiments.com/wp-content/uploads/2021/06/Vanilla-Ice-Cream-9.jpg",
+      "rating": 4.5,
+      "text":"“Classic creamy delight made with natural vanilla flavor.”"
+    },
+    {
+      "id" : 2,
+      "name" : "Strawberry",
+      "price" : 400,
+      "image" : "https://www.chewoutloud.com/wp-content/uploads/2024/04/Strawberry-Ice-Cream-in-Bowl-500x500.jpg",
+      "rating" : 4.6,
+      "text":"Juicy strawberries with rich creamy goodness."
+    },
+    {
+      "id" : 3,
+      "name": "Chocolate",
+      "price": 500,
+      "image": "https://www.milkmaid.in/sites/default/files/2022-12/Chocolate-Ice-Cream-335x300.jpg",
+      "rating": 4.7,
+      "text":"“Rich and creamy indulgence made with premium cocoa.”"
+    },
+    {
+      "id" : 4,
+      "name": "Mango",
+      "price": 300,
+      "image": "https://www.pocketfriendlyrecipes.com/wp-content/uploads/2025/05/Mango-Ice-Cream-25-500x500.jpg",
+      "rating": 4.8,
+      "text":"“Tropical creamy treat made with juicy ripe mangoes.”"
+    },
+
+    {
+    "id": 5,
+    "name": "Pistachio",
+    "price": 320,
+    "image": "https://www.mydarlingvegan.com/wp-content/uploads/2012/12/icecream.png",
+    "rating": 4.5,
+    "text": "Nutty and smooth pistachio ice cream with a rich texture."
+  },
+  {
+    "id": 6,
+    "name": "Cookies & Cream",
+    "price": 350,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ76Kngh_mkWfemCNURXqfhJG-Yr9Wps4Zo7A&s",
+    "rating": 4.6,
+    "text": "Creamy vanilla ice cream loaded with chocolate cookie chunks."
+  },
+  {
+    "id": 7,
+    "name": "Mint Chocolate Chip",
+    "price": 330,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCLdQB47lI1YuFPeeJKPEISmUWsFc-Lg-_uQ&s",
+    "rating": 4.4,
+    "text": "Refreshing mint ice cream with crunchy chocolate chips."
+  },
+  {
+    "id": 8,
+    "name": "Butter Pecan",
+    "price": 340,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_lCx0u3cPZn5zgNO23z_9eAXO9pRN_meiPg&s",
+    "rating": 4.5,
+    "text": "Buttery, nutty ice cream with roasted pecan pieces."
+  },
+  {
+    "id": 9,
+    "name": "Coffee",
+    "price": 310,
+    "image": "https://www.thehungrybites.com/wp-content/uploads/2023/05/easy-coffee-ice-cream-featured.jpg",
+    "rating": 4.3,
+    "text": "Bold coffee-flavored ice cream with a rich creamy base."
+  },
+  {
+    "id": 10,
+    "name": "Rocky Road",
+    "price": 360,
+    "image": "https://www.browneyedbaker.com/wp-content/uploads/2021/05/rocky-road-ice-cream-13-square.jpg",
+    "rating": 4.7,
+    "text": "Chocolate ice cream mixed with marshmallows and nuts."
+  },
+  {
+    "id": 11,
+    "name": "Blueberry Cheesecake",
+    "price": 370,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ98sUqdSbX9QTqyYzos56Np4L6avZWyK3ZXw&s",
+    "rating": 4.6,
+    "text": "Creamy cheesecake ice cream with swirls of blueberry sauce."
+  },
+  {
+    "id": 12,
+    "name": "Caramel Swirl",
+    "price": 350,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ8zflmQc5OeUmOJYF9X9nIDs_17ATO59rAA&s",
+    "rating": 4.5,
+    "text": "Rich caramel-flavored ice cream with sweet caramel swirls."
+  }
+
+  ]}
