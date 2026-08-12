@@ -10,7 +10,7 @@ import Footer from "./Footer";
 import About from "./About";
 //mport Dis from "./simple-app/src/Dis";
 import Newsletter from "./Newsletter";
-import Contact from "./contact";
+import Contact from "./Contact";
 import Aboutus from "./Aboutus";
 import Flavors from "./Flavors";
 import ProductPage from "./ProductPage";
