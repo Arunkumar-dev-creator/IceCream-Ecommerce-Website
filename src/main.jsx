@@ -5,8 +5,7 @@ import Login from "./Login";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Home from "./Home";
 import CourseList from "./CourseList";
-
-import Contact from "./contact";
+import Contact from "./Contact";
 import Aboutus from "./Aboutus";
 import NavScrollExample from "./NavScrollExample";
 import CreateAccount from "./Createaccount";
