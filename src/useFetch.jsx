@@ -3,31 +3,35 @@ import { useState, useEffect } from "react";
 const useFetch = (url) => {
   const [courses, setCourses] = useState(null);
   const [error, setError] = useState(null);
+
   useEffect(() => {
+    const controller = new AbortController();
 
-    const controller=new AbortController();
-    const signal=controller.signal;
+    fetch(url, {
+      signal: controller.signal,
+    })
+      .then((response) => {
+        if (!response.ok) {
+          throw new Error("Couldn't retrieve data...");
+        }
 
-    setTimeout(() => {
-      fetch(url,{signal})
-        .then((response) => {
-          if (!response.ok) {
-            throw Error("Couldn't retrive data...");
-          }
-          return response.json();
-        })
-        .then((data) => setCourses(data))
-        .catch((error) => {
+        return response.json();
+      })
+      .then((data) => {
+        // post.json structure: { post: [...] }
+        setCourses(data.post);
+      })
+      .catch((error) => {
+        if (error.name !== "AbortError") {
           console.log(error.message);
           setError(error.message);
-        });
-    });
-   
-    // return()=>{
-    //   console.log('Unmounted,CleaningUp');
-    //   controller.abort();
-    // }
-  }, []);
+        }
+      });
+
+    return () => {
+      controller.abort();
+    };
+  }, [url]);
 
   return [courses, error];
 };
