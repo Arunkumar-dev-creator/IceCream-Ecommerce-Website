@@ -8,7 +8,7 @@ import CourseList from "./CourseList";
 import Contact from "./Contact";
 import Aboutus from "./Aboutus";
 import NavScrollExample from "./NavScrollExample";
-import CreateAccount from "./Createaccount";
+import CreateAccount from "./CreateAccount";
 import ProductPage from "./ProductPage";
 const router = createBrowserRouter([
   {
