@@ -20,7 +20,7 @@ function Course(props) {
           <Card.Body >
             <Card.Title>{props.name}</Card.Title>
             <Card.Text>{props.rating} Rating</Card.Text>
-            <Card.Text className="text-danger fw-bold">{props.price}$</Card.Text>
+            <Card.Text className="text-danger fw-bold">{props.price}₹</Card.Text>
             <Card.Text>{props.text}</Card.Text>
             <div>
 <Button style={{}}

@@ -71,7 +71,7 @@ function Flavors() {
                   {flavor.description}
                 </Card.Text>
                 <div className="d-flex justify-content-between align-items-center">
-                  <h5 style={{ color: "#ff3385" }}>₹{flavor.price}</h5>
+                  <h1 style={{ color: "#ff3385" }}>₹{flavor.price}</h1>
                   <Button style={{ backgroundColor: "#d63384", border: "none" }}>Add to Cart</Button>
                 </div>
               </Card.Body>

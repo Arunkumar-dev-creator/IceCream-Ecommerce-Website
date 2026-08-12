@@ -39,7 +39,7 @@ function CreateAccount() {
       return;
     }
 
-    alert("Account created successfully! 🍦");
+    alert("Account created successfully!");
     navigate("/"); 
   };
 
@@ -62,7 +62,7 @@ function CreateAccount() {
             <Card className="shadow p-4" style={{ borderRadius: "5px", backgroundColor: "#f8f9fa" }}>
               <Card.Body>
                 <h3 className="text-center mb-4" style={{ color: "#0c0106ff" }}>
-                  Join the Sweet Club 🍦
+                  Join the Sweet Club
                 </h3>
 
                 <Form onSubmit={handleSubmit}>
