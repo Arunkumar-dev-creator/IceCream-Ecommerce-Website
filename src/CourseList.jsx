@@ -6,7 +6,7 @@ import Navbar from "./NavScrollExample";
 import { Link } from "react-router-dom"
 
 function CourseList() {
-  const [courses, error] = useFetch("http://localhost:3000/post");
+  const [courses, error] = useFetch("/post.json");
 
   function handleDelete(id) {
     const newCourses = courses.filter((course) => course.id != id);
